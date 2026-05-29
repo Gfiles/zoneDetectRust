@@ -1,0 +1,23 @@
+[package]
+name = "zoneDetect"
+version = "2026.5.20"
+edition = "2024"
+
+[[bin]]
+name = "zoneDetect"
+path = "src/main.rs"
+
+[build-dependencies]
+winres = "0.1"
+
+[dependencies]
+eframe = "0.27.2"
+egui = "0.27.2"
+image = "0.24"
+kornia = "0.1"
+nokhwa = { version = "0.10.11", features = ["input-native"] }
+chrono = "0.4"
+rosc = "0.4"
+serde = { version = "1.0.228", features = ["derive"] }
+toml = "1.1.2"
+tray-icon = "0.15"
